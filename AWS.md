@@ -6,6 +6,7 @@
   * Data Processing Pipelines
 * Core concepts:
   * Buckets - the name needs to be globally unique.
+* [S3 commands with the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html)
 
 ### Route 53
 * You can set your domain registration which points to that actual index.html and loads up the website when someone tries to go to your website.
@@ -28,6 +29,8 @@
 * It allows you to create and define a file which includes all the aws things you want to create, and then upload that to Cloudformation. Cloudformation will take that file and deploy every single thing for you.
 * Key Concepts:
   * Create templates containing resources
+
+    ![截圖 2023-06-29 下午12 42 12](https://github.com/yacheng3249/SoniQube/assets/78929479/a54bb9ef-7372-4123-8621-fd20bd0556ca)
 
 
 
