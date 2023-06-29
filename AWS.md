@@ -25,6 +25,9 @@
 * setting with MySQL:
 
 ### CloudFormation
+* It allows you to create and define a file which includes all the aws things you want to create, and then upload that to Cloudformation. Cloudformation will take that file and deploy every single thing for you.
+* Key Concepts:
+  * Create templates containing resources
 
 
 
