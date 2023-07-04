@@ -31,6 +31,20 @@
 
     ![截圖 2023-06-29 下午12 42 12](https://github.com/yacheng3249/SoniQube/assets/78929479/a54bb9ef-7372-4123-8621-fd20bd0556ca)
 
+* CloudFormation + serverless
+  ```
+  aws configure
+  ```
+  * Client:
+    ```
+    npm run build
+    serverless
+    ```
+  * Server:
+    ```
+    serverless deploy
+    ```
+
 
 
 
