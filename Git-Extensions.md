@@ -16,7 +16,7 @@ Stash: Commands -> Manage stashes
 
 [Cherry pick](https://git-extensions-documentation.readthedocs.io/en/release-3.5/modify_history.html#cherry-pick-commit): 當某些分支上的某些 commit 是你要的，但你又不想合併那一整個分支（也許是那個分支上其它 commit 是有問題的），便可使用 git cherry-pick 指令去複製想要的 commit 過來接在目前的分支後面。
 
-[Rebase](https://git-extensions-documentation.readthedocs.io/en/release-3.5/branches.html#rebase-branch): 切換到要rebase的分支 -> 選擇要接在哪個commit後面並按右鍵 -> Rebase current branch on -> Selected commit -> force push -> checkout to 'main' -> git merge 分支 -> push
+[Rebase](https://git-extensions-documentation.readthedocs.io/en/release-3.5/branches.html#rebase-branch): 切換到要rebase的分支 -> 選擇要接在哪個commit後面並按右鍵 -> Rebase current branch on -> Selected commit -> force push(如果有其他人也在共用這個分支，必須要小心，如果只有自己在用這個分支，則沒關係。) -> checkout to 'main' -> git merge 分支 -> push
 (參考: https://nulab.com/zh-tw/learn/software-development/git-tutorial/how-to-use-git/branching/rebase-branch/)
 
 [Interactive rebase](https://git-extensions-documentation.readthedocs.io/en/release-3.5/modify_history.html#interactive-rebase): 通常在還沒有推（Push）出去但感覺有點亂（或太瑣碎）的 Commit，可以先使用 Rebase 分支來整理完再推出去。
