@@ -4,7 +4,7 @@
 
 [Merge](https://git-extensions-documentation.readthedocs.io/en/release-3.5/branches.html#merge-branches)
 
-[Tag](git-extensions-documentation.readthedocs.io/en/release-3.5/tag.html#)
+[Tag](https://git-extensions-documentation.readthedocs.io/en/release-3.5/tag.html)
 
 Reset: 可以回到指定的commit，不會產生新的commit，參數有分soft, mixed, hard，hard會直接將工作區、暫緩區及 git 目錄都重置成目標Reset結點的資料內容，soft會保留工作區資料內容，不會異動到目前所有的實體檔案內容；也會保留暫緩區資料內容，讓暫緩區與 git 目錄資料內容是一致的。
 
