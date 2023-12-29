@@ -14,6 +14,12 @@
 ### CloudFront
 * It allows you to set up and deploy contributions that replicate some of the content from your general object storage to regional nodes, so you can have your application source deployed across the world close to the end users and optimize the experience for the users. For example, if you have customers that are located in Europe or Asia and they have to hit the North America server which takes some time, they will face some performance degradation without CloudFront.
 * It allows to enable https.
+* When you update the content in your S3 bucket and want those changes to be reflected immediately in CloudFront, you can use CloudFront's cache invalidation feature:
+  * Open the CloudFront console.
+  * Select your distribution.
+  * Go to the "Invalidations(無效判定)" tab.
+  * Choose "Create Invalidation."
+  * Enter the paths you want to invalidate. For example, `/*` invalidates all files. Note that it may take some time for the invalidation to complete.
 
 ### AWS Lambda
 * It is a serverless compute service which you can write and deploy functions.
