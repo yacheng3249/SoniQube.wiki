@@ -19,3 +19,5 @@ React.memo 在比較 props 改變時，背後是使用 Object.is() 去判定，�
 在重新渲染之間，用來緩存函式的方法。會回傳一個被 [memoized](https://en.wikipedia.org/wiki/Memoization) 的 `callback 函式`，只有在依賴發生變化時，才會更新。此方法通常用在性能優化時。
 
 [範例](https://playcode.io/1744111)：當點擊 + 按鈕 時，因為有使用 useCallback，所以子元件不會重新渲染，只有在 todos 發生變化時才會重新渲染。
+
+這三者的差別是 useMemo 會回傳 memoized 的一個值，useCallback 會回傳 memoized 的 function 然後 React.memo 會回傳 memoized 的 component!
